@@ -33,21 +33,21 @@
 		<meta property="dcterms:alternative" refines="#title">Eight Hundred Leagues on the Amazon</meta>
 		<meta property="dcterms:alternative" refines="#title">800 Leagues on the Amazon</meta>
 		<dc:subject id="subject-1">Adventure and adventurers--Fiction</dc:subject>
-		<dc:subject id="subject-2">Voyages and travels--Fiction</dc:subject>
-		<dc:subject id="subject-3">Brazil--Social life and customs--Fiction</dc:subject>
-		<dc:subject id="subject-4">Peru--Social life and customs--Fiction</dc:subject>
-		<dc:subject id="subject-5">Rafts--Fiction</dc:subject>
-		<dc:subject id="subject-6">Amazon River--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Voyages and travels--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Brazil--Social life and customs--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Peru--Social life and customs--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Rafts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Amazon River--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
 		<meta property="schema:genre">Adventure</meta>
